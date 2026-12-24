@@ -78,15 +78,15 @@ Note: Update this section according to the exact columns in your dataset.
 
 Main Dashboard
 
-<!-- Add your main dashboard screenshot below -->"Zepto Dashboard" (images/zepto-dashboard.png)
+<!-- Add your main dashboard screenshot below -->"Zepto Dashboard" (report/.png)
 
 Inventory Analysis
 
-<!-- Add your inventory analysis screenshot below -->"Inventory Analysis" (images/inventory-analysis.png)
+<!-- Add your inventory analysis screenshot below -->"Inventory Analysis" (images/stock.png)
 
 Category & Pricing Analysis
 
-<!-- Add your category analysis screenshot below -->"Category Analysis" (images/category-analysis.png)
+<!-- Add your category analysis screenshot below -->"Category Analysis" (images/category.png)
 
 💡 Key Business Questions
 
