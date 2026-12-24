@@ -75,12 +75,14 @@ Note: Update this section according to the exact columns in your dataset.
 - Developed an easy-to-understand dashboard for business analysis.
 
 📊 Dashboard Preview
-
-![Zepto Dashboard](images/report.png)
-
+### Revenue Analysis
+![Zepto Dashboard](images/revenue.png)
+### Stock Analysis
 ![Inventory Analysis](images/stock.png)
-
+### Category Analysis
 ![Category Analysis](images/category.png)
+### Report Analysis
+![Zepto Dashboard](images/report.png)
 
 
 💡 Key Business Questions
