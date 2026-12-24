@@ -76,17 +76,12 @@ Note: Update this section according to the exact columns in your dataset.
 
 📊 Dashboard Preview
 
-Main Dashboard
+![Zepto Dashboard](images/report.png)
 
-<!-- Add your main dashboard screenshot below -->"Zepto Dashboard" (images/report.png)
+![Inventory Analysis](images/stock.png)
 
-Inventory Analysis
+![Category Analysis](images/category.png)
 
-<!-- Add your inventory analysis screenshot below -->"Inventory Analysis" (images/stock.png)
-
-Category & Pricing Analysis
-
-<!-- Add your category analysis screenshot below -->"Category Analysis" (images/category.png)
 
 💡 Key Business Questions
 
