@@ -78,7 +78,7 @@ Note: Update this section according to the exact columns in your dataset.
 
 Main Dashboard
 
-<!-- Add your main dashboard screenshot below -->"Zepto Dashboard" (report/.png)
+<!-- Add your main dashboard screenshot below -->"Zepto Dashboard" (images/report.png)
 
 Inventory Analysis
 
@@ -109,25 +109,6 @@ The analysis is intended to identify:
 
 Add 3–5 actual findings from your completed dashboard here.
 
-📁 Repository Structure
-
-Zepto-Inventory-Analytics/
-│
-├── Dataset/
-│   └── zepto_inventory.csv
-│
-├── SQL/
-│   └── analysis_queries.sql
-│
-├── PowerBI/
-│   └── Zepto_Inventory_Analytics.pbix
-│
-├── images/
-│   ├── zepto-dashboard.png
-│   ├── inventory-analysis.png
-│   └── category-analysis.png
-│
-└── README.md
 
 🚀 How to Explore the Project
 
